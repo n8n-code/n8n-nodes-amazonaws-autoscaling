@@ -53,9 +53,141 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get attach instances, Post attach instances, Get attach load balancer target groups, Post attach load balancer target groups, Get attach load balancers, Post attach load balancers, Get attach traffic sources, Post attach traffic sources, Get batch delete scheduled action, Post batch delete scheduled action, Get batch put scheduled update group action, Post batch put scheduled update group action, Get cancel instance refresh, Post cancel instance refresh, Get complete lifecycle action, Post complete lifecycle action, Get create auto scaling group, Post create auto scaling group, Get create launch configuration, Post create launch configuration, Get create or update tags, Post create or update tags, Get delete auto scaling group, Post delete auto scaling group, Get delete launch configuration, Post delete launch configuration, Get delete lifecycle hook, Post delete lifecycle hook, Get delete notification configuration, Post delete notification configuration, Get delete policy, Post delete policy, Get delete scheduled action, Post delete scheduled action, Get delete tags, Post delete tags, Get delete warm pool, Post delete warm pool, Get describe account limits, Post describe account limits, Get describe adjustment types, Post describe adjustment types, Get describe auto scaling groups, Post describe auto scaling groups, Get describe auto scaling instances, Post describe auto scaling instances, Get describe auto scaling notification types, Post describe auto scaling notification types, Get describe instance refreshes, Post describe instance refreshes, Get describe launch configurations, Post describe launch configurations, Get describe lifecycle hook types, Post describe lifecycle hook types, Get describe lifecycle hooks, Post describe lifecycle hooks, Get describe load balancer target groups, Post describe load balancer target groups, Get describe load balancers, Post describe load balancers, Get describe metric collection types, Post describe metric collection types, Get describe notification configurations, Post describe notification configurations, Get describe policies, Post describe policies, Get describe scaling activities, Post describe scaling activities, Get describe scaling process types, Post describe scaling process types, Get describe scheduled actions, Post describe scheduled actions, Get describe tags, Post describe tags, Get describe termination policy types, Post describe termination policy types, Get describe traffic sources, Post describe traffic sources, Get describe warm pool, Post describe warm pool, Get detach instances, Post detach instances, Get detach load balancer target groups, Post detach load balancer target groups, Get detach load balancers, Post detach load balancers, Get detach traffic sources, Post detach traffic sources, Get disable metrics collection, Post disable metrics collection, Get enable metrics collection, Post enable metrics collection, Get enter standby, Post enter standby, Get execute policy, Post execute policy, Get exit standby, Post exit standby, Get get predictive scaling forecast, Post get predictive scaling forecast, Get put lifecycle hook, Post put lifecycle hook, Get put notification configuration, Post put notification configuration, Get put scaling policy, Post put scaling policy, Get put scheduled update group action, Post put scheduled update group action, Get put warm pool, Post put warm pool, Get record lifecycle action heartbeat, Post record lifecycle action heartbeat, Get resume processes, Post resume processes, Get rollback instance refresh, Post rollback instance refresh, Get set desired capacity, Post set desired capacity, Get set instance health, Post set instance health, Get set instance protection, Post set instance protection, Get start instance refresh, Post start instance refresh, Get suspend processes, Post suspend processes, Get terminate instance in auto scaling group, Post terminate instance in auto scaling group, Get update auto scaling group, Post update auto scaling group |
+<details>
+<summary><b>Default</b> (130 operations)</summary>
+
+- Get Attach Instances
+- Post Attach Instances
+- Get Attach Load Balancer Target Groups
+- Post Attach Load Balancer Target Groups
+- Get Attach Load Balancers
+- Post Attach Load Balancers
+- Get Attach Traffic Sources
+- Post Attach Traffic Sources
+- Get Batch Delete Scheduled Action
+- Post Batch Delete Scheduled Action
+- Get Batch Put Scheduled Update Group Action
+- Post Batch Put Scheduled Update Group Action
+- Get Cancel Instance Refresh
+- Post Cancel Instance Refresh
+- Get Complete Lifecycle Action
+- Post Complete Lifecycle Action
+- Get Create Auto Scaling Group
+- Post Create Auto Scaling Group
+- Get Create Launch Configuration
+- Post Create Launch Configuration
+- Get Create Or Update Tags
+- Post Create Or Update Tags
+- Get Delete Auto Scaling Group
+- Post Delete Auto Scaling Group
+- Get Delete Launch Configuration
+- Post Delete Launch Configuration
+- Get Delete Lifecycle Hook
+- Post Delete Lifecycle Hook
+- Get Delete Notification Configuration
+- Post Delete Notification Configuration
+- Get Delete Policy
+- Post Delete Policy
+- Get Delete Scheduled Action
+- Post Delete Scheduled Action
+- Get Delete Tags
+- Post Delete Tags
+- Get Delete Warm Pool
+- Post Delete Warm Pool
+- Get Describe Account Limits
+- Post Describe Account Limits
+- Get Describe Adjustment Types
+- Post Describe Adjustment Types
+- Get Describe Auto Scaling Groups
+- Post Describe Auto Scaling Groups
+- Get Describe Auto Scaling Instances
+- Post Describe Auto Scaling Instances
+- Get Describe Auto Scaling Notification Types
+- Post Describe Auto Scaling Notification Types
+- Get Describe Instance Refreshes
+- Post Describe Instance Refreshes
+- Get Describe Launch Configurations
+- Post Describe Launch Configurations
+- Get Describe Lifecycle Hook Types
+- Post Describe Lifecycle Hook Types
+- Get Describe Lifecycle Hooks
+- Post Describe Lifecycle Hooks
+- Get Describe Load Balancer Target Groups
+- Post Describe Load Balancer Target Groups
+- Get Describe Load Balancers
+- Post Describe Load Balancers
+- Get Describe Metric Collection Types
+- Post Describe Metric Collection Types
+- Get Describe Notification Configurations
+- Post Describe Notification Configurations
+- Get Describe Policies
+- Post Describe Policies
+- Get Describe Scaling Activities
+- Post Describe Scaling Activities
+- Get Describe Scaling Process Types
+- Post Describe Scaling Process Types
+- Get Describe Scheduled Actions
+- Post Describe Scheduled Actions
+- Get Describe Tags
+- Post Describe Tags
+- Get Describe Termination Policy Types
+- Post Describe Termination Policy Types
+- Get Describe Traffic Sources
+- Post Describe Traffic Sources
+- Get Describe Warm Pool
+- Post Describe Warm Pool
+- Get Detach Instances
+- Post Detach Instances
+- Get Detach Load Balancer Target Groups
+- Post Detach Load Balancer Target Groups
+- Get Detach Load Balancers
+- Post Detach Load Balancers
+- Get Detach Traffic Sources
+- Post Detach Traffic Sources
+- Get Disable Metrics Collection
+- Post Disable Metrics Collection
+- Get Enable Metrics Collection
+- Post Enable Metrics Collection
+- Get Enter Standby
+- Post Enter Standby
+- Get Execute Policy
+- Post Execute Policy
+- Get Exit Standby
+- Post Exit Standby
+- Get Get Predictive Scaling Forecast
+- Post Get Predictive Scaling Forecast
+- Get Put Lifecycle Hook
+- Post Put Lifecycle Hook
+- Get Put Notification Configuration
+- Post Put Notification Configuration
+- Get Put Scaling Policy
+- Post Put Scaling Policy
+- Get Put Scheduled Update Group Action
+- Post Put Scheduled Update Group Action
+- Get Put Warm Pool
+- Post Put Warm Pool
+- Get Record Lifecycle Action Heartbeat
+- Post Record Lifecycle Action Heartbeat
+- Get Resume Processes
+- Post Resume Processes
+- Get Rollback Instance Refresh
+- Post Rollback Instance Refresh
+- Get Set Desired Capacity
+- Post Set Desired Capacity
+- Get Set Instance Health
+- Post Set Instance Health
+- Get Set Instance Protection
+- Post Set Instance Protection
+- Get Start Instance Refresh
+- Post Start Instance Refresh
+- Get Suspend Processes
+- Post Suspend Processes
+- Get Terminate Instance In Auto Scaling Group
+- Post Terminate Instance In Auto Scaling Group
+- Get Update Auto Scaling Group
+- Post Update Auto Scaling Group
+
+</details>
 
 ---
 

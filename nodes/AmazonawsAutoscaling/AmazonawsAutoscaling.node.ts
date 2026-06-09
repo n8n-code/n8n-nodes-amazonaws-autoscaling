@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsAutoscaling implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-autoscaling',
+		displayName: 'Amazonaws Autoscaling',
 		name: 'N8nDevAmazonawsAutoscaling',
 		icon: { light: 'file:./amazonaws-autoscaling.png', dark: 'file:./amazonaws-autoscaling.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Amazon EC2 Auto Scaling Amazon EC2 Auto Scaling is designed to automatically launch and terminate EC2 instances based on user-defined scaling policies, scheduled actions, an..',
-		defaults: { name: 'amazonaws-autoscaling' },
+		description: 'Automatically launch and terminate EC2 instances based on policies and schedules.',
+		defaults: { name: 'Amazonaws Autoscaling' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

@@ -3633,7 +3633,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"description": "The ID of the instance.",
 			"default": "",
@@ -3987,7 +3987,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"description": "The ID of the instance used to base the launch configuration on. If specified, Amazon EC2 Auto Scaling uses the configuration values from the specified instance to create a new launch configuration. To get the instance ID, use the Amazon EC2 <a href=\"https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_DescribeInstances.html\">DescribeInstances</a> API operation. For more information, see <a href=\"https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-asg-from-instance.html\">Creating an Auto Scaling group using an EC2 instance</a> in the <i>Amazon EC2 Auto Scaling User Guide</i>.",
 			"default": "",
@@ -4818,7 +4818,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Image Id",
+			"displayName": "Image ID",
 			"name": "ImageId",
 			"description": "<p>The ID of the Amazon Machine Image (AMI) that was assigned during registration. For more information, see <a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/finding-an-ami.html\">Finding a Linux AMI</a> in the <i>Amazon EC2 User Guide for Linux Instances</i>.</p> <p>If you specify <code>InstanceId</code>, an <code>ImageId</code> is not required.</p>",
 			"default": "",
@@ -4893,7 +4893,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Classic Link VPC Id",
+			"displayName": "Classic Link VPC ID",
 			"name": "ClassicLinkVPCId",
 			"description": "Available for backward compatibility.",
 			"default": "",
@@ -4968,7 +4968,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"description": "<p>The ID of the instance to use to create the launch configuration. The new launch configuration derives attributes from the instance, except for the block device mapping.</p> <p>To create a launch configuration with a block device mapping or override any other instance attributes, specify them as part of the same request.</p> <p>For more information, see <a href=\"https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-lc-with-instanceID.html\">Creating a launch configuration using an EC2 instance</a> in the <i>Amazon EC2 Auto Scaling User Guide</i>.</p>",
 			"default": "",
@@ -5018,7 +5018,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Kernel Id",
+			"displayName": "Kernel ID",
 			"name": "KernelId",
 			"description": "<p>The ID of the kernel associated with the AMI.</p> <note> <p>We recommend that you use PV-GRUB instead of kernels and RAM disks. For more information, see <a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/UserProvidedKernels.html\">User provided kernels</a> in the <i>Amazon EC2 User Guide for Linux Instances</i>.</p> </note>",
 			"default": "",
@@ -5043,7 +5043,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Ramdisk Id",
+			"displayName": "Ramdisk ID",
 			"name": "RamdiskId",
 			"description": "<p>The ID of the RAM disk to select.</p> <note> <p>We recommend that you use PV-GRUB instead of kernels and RAM disks. For more information, see <a href=\"https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/UserProvidedKernels.html\">User provided kernels</a> in the <i>Amazon EC2 User Guide for Linux Instances</i>.</p> </note>",
 			"default": "",
@@ -19582,7 +19582,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"description": "The ID of the instance.",
 			"default": "",
@@ -20672,7 +20672,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"required": true,
 			"description": "The ID of the instance.",
@@ -21897,7 +21897,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Instance Id",
+			"displayName": "Instance ID",
 			"name": "InstanceId",
 			"required": true,
 			"description": "The ID of the instance.",

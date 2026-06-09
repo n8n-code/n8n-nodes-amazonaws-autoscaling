@@ -8,7 +8,7 @@ import type {
 export class AmazonawsAutoscalingApi implements ICredentialType {
 	name = 'N8nDevAmazonawsAutoscalingApi';
 
-	displayName = 'amazonaws-autoscaling API';
+	displayName = 'Amazonaws Autoscaling API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsAutoscaling/amazonaws-autoscaling.png', dark: 'file:../nodes/AmazonawsAutoscaling/amazonaws-autoscaling.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsAutoscalingApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://autoscaling.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-autoscaling API server',
+			description: 'The base URL of your Amazonaws Autoscaling API server',
 		},
 		{
 			displayName: 'API Key',
